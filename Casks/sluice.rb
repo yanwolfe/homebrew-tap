@@ -1,6 +1,6 @@
 cask "sluice" do
-  version "1.2.5"
-  sha256 "f6224c4a5e7ee88a10cb79fda915f5bd48c00796452a75a6aa14ab5ddd3bb730"
+  version "1.2.6"
+  sha256 "8e78945fd3876fda4ccea4983634af7bd57aa817bab922499dd0202b15034809"
 
   url "https://github.com/yanwolfe/sluice/releases/download/v#{version}/Sluice-v#{version}-macos.zip"
   name "Sluice"
